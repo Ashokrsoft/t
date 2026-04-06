@@ -35,7 +35,7 @@ test.describe('WhatsApp Workflow Automation', () => {
       await loginPage.login(credentials.companyName, credentials.userName, credentials.password);
       await loginPage.confirmAlreadyLoggedInIfShown();
       await settingsPage.waitForReady();
-    });
+    }); 
 
     await test.step('Navigate to Settings and Workflow', async () => {
       await settingsPage.openWorkflowSettings();
@@ -44,7 +44,7 @@ test.describe('WhatsApp Workflow Automation', () => {
 
     await test.step('Create a new WhatsApp workflow', async () => {
       await workflowPage.createWhatsAppWorkflow({
-        moduleName: 'Saroo',
+        moduleName: 'Saroo',   //Dynamic Module 
         workflowName,
         assigneeName: 'Ashok',
         whatsappTaskTitle,
