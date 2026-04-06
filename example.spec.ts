@@ -4,7 +4,6 @@ import { Assert } from 'node:assert';
 test('test', async ({ page }) => {
   await page.goto('https://rdot.in/public/login');
   await page.getByRole('textbox', { name: 'Company Name' }).click();
-  await page.getByRole()
   await page.getByRole('textbox', { name: 'Company Name' }).fill('SARAVANAn');
   await page.getByRole('textbox', { name: 'Company Name' }).press('Tab');
   await page.getByRole('textbox', { name: 'User Name' }).fill('rsoft');
