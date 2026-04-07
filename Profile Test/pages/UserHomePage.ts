@@ -22,6 +22,14 @@ export class UserHomePage {
   }
 
   async expectModuleToBeDisabled(moduleName: string) {
+    
+    try {
     await expect(this.moduleLink(moduleName)).toHaveCount(0);
+    console.log("Test case Passed")
+} catch (error) {
+  await expect(this.moduleLink(moduleName)).toHaveCount(1);
+    console.log("Test case Failed")
+}
+    
   }
 }

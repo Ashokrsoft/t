@@ -41,5 +41,7 @@ test.describe('Profile module access', () => {
 
     await userHomePage.openHeaderPanel();
     await userHomePage.expectModuleToBeDisabled(restrictedModuleName);
+    
+    
   });
 });
